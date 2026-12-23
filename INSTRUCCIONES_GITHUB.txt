@@ -1,0 +1,8 @@
+1. Descomprime este ZIP en tu ordenador.
+2. En github.com crea un repositorio nuevo, por ejemplo AceleraInclinometro, con rama main.
+3. En el repositorio: Add file > Upload files. Arrastra TODOS los archivos y carpetas del contenido descomprimido, incluida la carpeta oculta .github. Confirma Commit changes.
+4. Abre la pestaña Actions > Compilar APK Android > Run workflow (o espera la ejecución automática tras subir archivos).
+5. Abre la ejecución completada y descarga el artifact AceleraInclinometro-APK en la sección Artifacts.
+6. Descomprime el artifact y transfiere app-debug.apk al móvil para instalarlo. Android puede pedir permiso para instalar desde esa aplicación.
+
+IMPORTANTE: el ZIP no es el APK. No se ha ejecutado la compilación en GitHub desde este entorno. Si GitHub muestra un error de compilación, copia el texto del error para corregirlo.
